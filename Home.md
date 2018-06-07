@@ -33,9 +33,13 @@ p0.整理一份目前互联网行业内所涉及的验证方法大全，并提�
 
 ### 参考：
 美团点评业务风控系统构建经验，https://tech.meituan.com/risk-control-system-experience-sharing.html
+
 敢付敢赔背后的互联网实时风控技术，http://www.infoq.com/cn/presentations/internet-real-time-wind-control-technology
+
 支付宝怎么做风险控制？，http://www.pingwest.com/alipay-safety/
+
 支付宝等大型支付系统交易额巨大，后台系统是如何对账和风控的呢？，https://www.zhihu.com/question/20091391
+
 身份认证的基础逻辑和设计原则，http://www.ylzhu.com/?p=133
 
 
