@@ -3,22 +3,22 @@ Welcome to the FYI wiki!
 本文章内容意在为入职前的新同学提供合理地学习计划，大纲如下：
 
 # Tech
-## * Linux
+## Linux
 ### 目标：能够自主完成日常开发和基础运维
 ### 计划：
-p0.基本shell命令，参考http://www.cnblogs.com/peida/archive/2012/12/05/2803591.html
+p0.基本shell命令，参考http://www.cnblogs.com/peida/archive/2012/12/05/2803591.html/n
 p0.load相关，参考http://www.habadog.com/2015/02/27/what-is-load-average/  ,  http://blog.scoutapp.com/articles/2009/07/31/understanding-load-averages
-## * Java
+## Java
 ### 目标：掌握基本开发能力，代码规范整洁
 ### 计划：
 p0.选一本java书籍，如《Thinking in Java》等
 p0.《代码整洁之道》
-## * DB
+## DB
 ### 目标：掌握基本sql语法，了解mysql数据类型、索引、事务等概念
 ### 计划：
 p0.基本语法，入门可选《MySQL必知必会》
 p1.数据类型、索引、事务等概念，进阶《高性能MySQL（第三版）》
-## * Others
+## Others
 p0.git操作，参考http://rogerdudler.github.io/git-guide/index.zh.html
 p1.maven+spring+mybatis,熟悉框架
 
